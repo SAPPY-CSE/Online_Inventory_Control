@@ -1,0 +1,20 @@
+body{
+    background-color: bisque;
+    display: flex;
+}
+
+.ois{
+    color: blue;
+}
+
+.add {
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.substract{
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 5px;
+}
